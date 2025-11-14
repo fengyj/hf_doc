@@ -1,0 +1,66 @@
+# 字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+.env/
+.venv/
+env/
+virtualenv/
+
+# 包管理
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+sdist/
+var/
+wheels/
+*.whl
+pip-wheel-metadata/
+Pipfile.lock
+
+# 缓存和临时文件
+.pytest_cache/
+.coverage
+coverage.xml
+*.cache
+nosetests.xml
+*.log
+*.pid
+*.swp
+*~
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 敏感信息
+*.env
+*.pem
+*.key
+*.crt
+secrets/
+credentials.json
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 其他
+*.bak
+*.swp
+*.tmp
+
+# 项目
+hf_source/
+translated/

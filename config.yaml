@@ -1,0 +1,17 @@
+# Configuration file for document translation system
+
+# LLM Configuration
+model: qwen-turbo
+base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+api_key_env: QWEN_API_KEY
+temperature: 0.1
+max_tokens: 128000
+
+# Paths Configuration
+source_dir: hf_source/docs/source
+output_base_dir: translated/lerobot
+site_base_path: /lerobot
+
+# Processing Options
+batch_size: 5
+timeout: 120
